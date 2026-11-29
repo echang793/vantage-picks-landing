@@ -1,125 +1,123 @@
 {
-  "generated_at": "2026-11-24T17:01:33+00:00",
+  "generated_at": "2026-11-29T17:02:00+00:00",
   "season": {
-    "record": "47-41-3",
+    "record": "47-48-3",
     "wins": 47,
-    "losses": 41,
+    "losses": 48,
     "push": 3,
-    "units": 22.12,
+    "units": 19.54,
     "streak": {
-      "dir": "W",
+      "dir": "L",
       "n": 7
     },
     "rolling_win_pct": 0.5238,
     "rolling_n": 50
   },
   "pending": {
-    "strong": [
-      {
-        "game": "TCU @ Texas Tech",
-        "pick": "TCU +14",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-27T01:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.95,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "UConn @ Wyoming",
-        "pick": "Wyoming +3",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-28T17:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.0,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "Louisville @ Kentucky",
-        "pick": "Louisville -3",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-28T17:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.33,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "Michigan @ Ohio State",
-        "pick": "Michigan +10.5",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-28T17:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.25,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "Marshall @ UL Monroe",
-        "pick": "UL Monroe +5.5",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-28T18:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.47,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "Michigan State @ Rutgers",
-        "pick": "Rutgers +3.5",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-28T21:15:00Z",
-        "result": "pending",
-        "kelly_pct": 0.44,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "Tennessee @ Vanderbilt",
-        "pick": "Vanderbilt +13.5",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-11-29T00:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.14,
-        "units_pnl": null,
-        "clv": null
-      }
-    ],
+    "strong": [],
     "moderate": [],
-    "totals": [
-      {
-        "game": "Miami (OH) @ Western Michigan",
-        "pick": "Under 45.5",
-        "tier": "Total",
-        "bet_type": "total",
-        "kickoff_iso": "2026-11-25T00:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.0,
-        "units_pnl": null,
-        "clv": null
-      },
-      {
-        "game": "Cincinnati @ BYU",
-        "pick": "Under 56.5",
-        "tier": "Total",
-        "bet_type": "total",
-        "kickoff_iso": "2026-11-28T20:30:00Z",
-        "result": "pending",
-        "kelly_pct": 0.0,
-        "units_pnl": null,
-        "clv": null
-      }
-    ]
+    "totals": []
   },
   "recent_results": [
+    {
+      "game": "Tennessee @ Vanderbilt",
+      "pick": "Vanderbilt +13.5",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-29T00:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.14,
+      "units_pnl": -0.14,
+      "clv": 0.5
+    },
+    {
+      "game": "Michigan State @ Rutgers",
+      "pick": "Rutgers +3.5",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-28T21:15:00Z",
+      "result": "loss",
+      "kelly_pct": 0.44,
+      "units_pnl": -0.44,
+      "clv": 1.0
+    },
+    {
+      "game": "Cincinnati @ BYU",
+      "pick": "Under 56.5",
+      "tier": "Total",
+      "bet_type": "total",
+      "kickoff_iso": "2026-11-28T20:30:00Z",
+      "result": "win",
+      "kelly_pct": 0.0,
+      "units_pnl": 0.0,
+      "clv": 3.0
+    },
+    {
+      "game": "Marshall @ UL Monroe",
+      "pick": "UL Monroe +5.5",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-28T18:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.47,
+      "units_pnl": -0.47,
+      "clv": -1.5
+    },
+    {
+      "game": "UConn @ Wyoming",
+      "pick": "Wyoming +3",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-28T17:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.0,
+      "units_pnl": -0.0,
+      "clv": 0.0
+    },
+    {
+      "game": "Louisville @ Kentucky",
+      "pick": "Louisville -3",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-28T17:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.33,
+      "units_pnl": -0.33,
+      "clv": 0.5
+    },
+    {
+      "game": "Michigan @ Ohio State",
+      "pick": "Michigan +10.5",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-28T17:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.25,
+      "units_pnl": -0.25,
+      "clv": 0.5
+    },
+    {
+      "game": "TCU @ Texas Tech",
+      "pick": "TCU +14",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-11-27T01:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.95,
+      "units_pnl": -0.95,
+      "clv": 0.5
+    },
+    {
+      "game": "Miami (OH) @ Western Michigan",
+      "pick": "Under 45.5",
+      "tier": "Total",
+      "bet_type": "total",
+      "kickoff_iso": "2026-11-25T00:00:00Z",
+      "result": "loss",
+      "kelly_pct": 0.0,
+      "units_pnl": -0.0,
+      "clv": 1.0
+    },
     {
       "game": "Utah @ TCU",
       "pick": "TCU +7",
@@ -185,105 +183,6 @@
       "kelly_pct": 0.67,
       "units_pnl": 0.65,
       "clv": -1.0
-    },
-    {
-      "game": "UL Monroe @ App State",
-      "pick": "UL Monroe +14",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T19:30:00Z",
-      "result": "win",
-      "kelly_pct": 0.44,
-      "units_pnl": 0.42,
-      "clv": 0.0
-    },
-    {
-      "game": "Middle Tennessee @ Sam Houston",
-      "pick": "Sam Houston +5.5",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T19:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": -0.5
-    },
-    {
-      "game": "Houston @ West Virginia",
-      "pick": "West Virginia +8.5",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T18:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": 1.5
-    },
-    {
-      "game": "Houston @ West Virginia",
-      "pick": "Under 70.5",
-      "tier": "Total",
-      "bet_type": "total",
-      "kickoff_iso": "2026-11-21T18:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": -1.5
-    },
-    {
-      "game": "Ohio State @ Nebraska",
-      "pick": "Nebraska +3",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T17:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": -0.5
-    },
-    {
-      "game": "East Carolina @ Army",
-      "pick": "East Carolina +5.5",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T17:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.4,
-      "units_pnl": 0.38,
-      "clv": 1.0
-    },
-    {
-      "game": "BYU @ Kansas",
-      "pick": "Kansas +5.5",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T17:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": 1.5
-    },
-    {
-      "game": "Colorado @ Cincinnati",
-      "pick": "Colorado +3",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T17:00:00Z",
-      "result": "loss",
-      "kelly_pct": 0.0,
-      "units_pnl": -0.0,
-      "clv": 0.5
-    },
-    {
-      "game": "New Mexico @ Wyoming",
-      "pick": "Wyoming +7.5",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T02:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": -2.5
     }
   ]
 }
