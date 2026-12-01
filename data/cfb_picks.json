@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:02:50+00:00",
+  "generated_at": "2026-12-01T17:02:29+00:00",
   "season": {
     "record": "47-48-3",
     "wins": 47,
@@ -15,9 +15,33 @@
     "rolling_n": 50
   },
   "pending": {
-    "strong": [],
+    "strong": [
+      {
+        "game": "Jacksonville State @ Liberty",
+        "pick": "Jacksonville State +13.5",
+        "tier": "Pick",
+        "bet_type": "spread",
+        "kickoff_iso": "2026-12-04T23:00:00Z",
+        "result": "pending",
+        "kelly_pct": 0.0,
+        "units_pnl": null,
+        "clv": null
+      }
+    ],
     "moderate": [],
-    "totals": []
+    "totals": [
+      {
+        "game": "Wake Forest @ Miami",
+        "pick": "Over 57.5",
+        "tier": "Total",
+        "bet_type": "total",
+        "kickoff_iso": "2026-12-05T17:00:00Z",
+        "result": "pending",
+        "kelly_pct": 0.0,
+        "units_pnl": null,
+        "clv": null
+      }
+    ]
   },
   "recent_results": [
     {
