@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-11-29T17:02:00+00:00",
+  "generated_at": "2026-12-01T04:02:50+00:00",
   "season": {
     "record": "47-48-3",
     "wins": 47,
     "losses": 48,
     "push": 3,
-    "units": 19.54,
+    "units": -4.15,
+    "all_bets_units": 19.54,
     "streak": {
       "dir": "L",
       "n": 7
