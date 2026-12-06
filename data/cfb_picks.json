@@ -1,49 +1,47 @@
 {
-  "generated_at": "2026-12-01T17:02:29+00:00",
+  "generated_at": "2026-12-06T17:01:57+00:00",
   "season": {
-    "record": "47-48-3",
-    "wins": 47,
+    "record": "48-48-3",
+    "wins": 48,
     "losses": 48,
     "push": 3,
     "units": -4.15,
     "all_bets_units": 19.54,
     "streak": {
-      "dir": "L",
-      "n": 7
+      "dir": "W",
+      "n": 1
     },
     "rolling_win_pct": 0.5238,
     "rolling_n": 50
   },
   "pending": {
-    "strong": [
-      {
-        "game": "Jacksonville State @ Liberty",
-        "pick": "Jacksonville State +13.5",
-        "tier": "Pick",
-        "bet_type": "spread",
-        "kickoff_iso": "2026-12-04T23:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.0,
-        "units_pnl": null,
-        "clv": null
-      }
-    ],
+    "strong": [],
     "moderate": [],
-    "totals": [
-      {
-        "game": "Wake Forest @ Miami",
-        "pick": "Over 57.5",
-        "tier": "Total",
-        "bet_type": "total",
-        "kickoff_iso": "2026-12-05T17:00:00Z",
-        "result": "pending",
-        "kelly_pct": 0.0,
-        "units_pnl": null,
-        "clv": null
-      }
-    ]
+    "totals": []
   },
   "recent_results": [
+    {
+      "game": "Wake Forest @ Miami",
+      "pick": "Over 57.5",
+      "tier": "Total",
+      "bet_type": "total",
+      "kickoff_iso": "2026-12-05T17:00:00Z",
+      "result": "win",
+      "kelly_pct": 0.0,
+      "units_pnl": 0.0,
+      "clv": 1.0
+    },
+    {
+      "game": "Jacksonville State @ Liberty",
+      "pick": "Jacksonville State +13.5",
+      "tier": "Pick",
+      "bet_type": "spread",
+      "kickoff_iso": "2026-12-04T23:00:00Z",
+      "result": "win",
+      "kelly_pct": 0.0,
+      "units_pnl": 0.0,
+      "clv": 1.0
+    },
     {
       "game": "Tennessee @ Vanderbilt",
       "pick": "Vanderbilt +13.5",
@@ -186,28 +184,6 @@
       "kelly_pct": 0.0,
       "units_pnl": 0.0,
       "clv": -0.5
-    },
-    {
-      "game": "NC State @ Florida State",
-      "pick": "Under 56.5",
-      "tier": "Total",
-      "bet_type": "total",
-      "kickoff_iso": "2026-11-21T20:30:00.000Z",
-      "result": "win",
-      "kelly_pct": 0.0,
-      "units_pnl": 0.0,
-      "clv": 0.0
-    },
-    {
-      "game": "Florida International @ Kennesaw State",
-      "pick": "Kennesaw State -3.5",
-      "tier": "Pick",
-      "bet_type": "spread",
-      "kickoff_iso": "2026-11-21T20:00:00Z",
-      "result": "win",
-      "kelly_pct": 0.67,
-      "units_pnl": 0.65,
-      "clv": -1.0
     }
   ]
 }
