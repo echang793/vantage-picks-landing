@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>UFC Octagon — Vantage Picks</title>
+<title>UFC Track Record — Vantage Bets</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -11,7 +11,10 @@
     background: #0d0f14; color: #f1ede3; font-family: 'JetBrains Mono', monospace;
     padding: 32px 20px 60px; max-width: 900px; margin: 0 auto;
   }
-  a { color: #e05c4a; }
+  a { color: #d4af37; }
+  .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .brand .chip { width: 28px; height: 28px; }
+  .brand .wordmark { margin-bottom: 0; color: #d4af37; }
   .wordmark { font-size: 12px; letter-spacing: .35em; text-transform: uppercase;
     color: rgba(241,237,227,.45); margin-bottom: 6px; }
   h1 { font-size: clamp(26px, 6vw, 42px); font-weight: 700; letter-spacing: .03em;
@@ -24,7 +27,7 @@
   @media (max-width: 640px) { .stats-row { grid-template-columns: repeat(2, 1fr); } }
   .stat { background: #13161d; border: 1px solid rgba(241,237,227,.1); border-radius: 4px;
     padding: 16px; }
-  .stat .v { font-size: 26px; font-weight: 700; color: #e05c4a; }
+  .stat .v { font-size: 26px; font-weight: 700; color: #d4af37; }
   .stat .l { font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
     color: rgba(241,237,227,.4); margin-top: 6px; }
   h2 { font-size: 14px; letter-spacing: .15em; text-transform: uppercase;
@@ -39,6 +42,10 @@
   .tier-MED { color: #c8b46a; font-weight: 700; }
   .tier-LOW { color: rgba(241,237,227,.4); font-weight: 700; }
   .table-wrap { overflow-x: auto; }
+  ul.counts { list-style: none; font-size: 12px; line-height: 1.6; color: rgba(241,237,227,.75); }
+  ul.counts li { margin-bottom: 8px; }
+  ul.counts b { color: #f1ede3; }
+  .note { font-size: 11px; color: rgba(241,237,227,.45); margin-bottom: 10px; }
   footer { margin-top: 56px; font-size: 10px; letter-spacing: .2em;
     color: rgba(241,237,227,.2); text-transform: uppercase; }
   footer a { color: rgba(241,237,227,.35); }
@@ -46,31 +53,46 @@
 </head>
 <body>
 
-<div class="wordmark">Vantage Analytics</div>
-<h1>UFC Octagon</h1>
-<p class="tagline">XGBoost + SVM + NN ensemble · staked picks only, real graded results</p>
-<p class="updated">Snapshot generated 2026-12-13 07:59 UTC · picks from 2026-05-16 – 2026-12-12</p>
+<div class="brand"><svg class="chip" viewBox="90 90 420 420" aria-hidden="true"><circle cx="300" cy="300" r="210" fill="#d4af37"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(0 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(45 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(90 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(135 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(180 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(225 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(270 300 300)"/><rect x="288" y="92" width="24" height="56" fill="#0d0d0d" transform="rotate(315 300 300)"/><circle cx="300" cy="300" r="140" fill="#0d0d0d"/><circle cx="300" cy="300" r="122" fill="none" stroke="#d4af37" stroke-width="6" stroke-dasharray="14 12"/><polygon points="232,240 276,240 300,320 324,240 368,240 326,370 274,370" fill="#f5e6b3"/></svg><span class="wordmark">Vantage Bets</span></div>
+<h1>UFC Track Record</h1>
+<p class="tagline">XGBoost + SVM + NN ensemble · every logged pick graded; only staked bets carry money</p>
+<p class="updated">Snapshot generated 2026-12-21 16:42 UTC · picks from 2026-05-16 – 2026-12-12</p>
 
 <div class="stats-row">
-  <div class="stat"><div class="v">30-15</div><div class="l">staked record</div></div>
-  <div class="stat"><div class="v">+3.7u</div><div class="l">net units</div></div>
-  <div class="stat"><div class="v">+3.5%</div><div class="l">ROI on staked</div></div>
-  <div class="stat"><div class="v">239</div><div class="l">picks graded</div></div>
+  <div class="stat"><div class="v">30-15</div><div class="l">record on 45 staked bets</div></div>
+  <div class="stat"><div class="v">+3.7u</div><div class="l">net units, staked bets</div></div>
+  <div class="stat"><div class="v">+3.5%</div><div class="l">return per unit staked</div></div>
+  <div class="stat"><div class="v">239</div><div class="l">picks graded (staked or not)</div></div>
 </div>
 
-<h2>By confidence tier</h2>
+<h2>What these numbers count</h2>
+<ul class="counts">
+  <li><b>239 picks graded</b>: every pick the model logged and that has a result, whether or not money went on it.
+    The log keeps picks at 60%+ model confidence; 11 earlier picks under 60%, logged before that rule, are included.
+    1 fight ending in a draw, no contest or cancellation is left out.</li>
+  <li><b>45 staked bets</b>: the picks that got a stake, because the model's
+    probability beat the price by enough. Only these count toward the record, net units and return.
+    The other 194 picks were tracked but never bet.</li>
+  <li><b>179 picks in the tier table</b>: the 239 graded picks minus the 60 where one
+    fighter had no earlier UFC fight. With no history the model's number is just the betting price,
+    so those picks say nothing about the model and are left out of the tier hit rates.</li>
+  <li>Units: 1u is one betting unit. Profit uses the price recorded for the bet.</li>
+</ul>
+
+<h2>By confidence tier (picks with a model read, staked or not)</h2>
+<p class="note">HIGH is 75%+ model confidence, MED 65-75%, LOW under 65%. LOW picks are shown but never bet.</p>
 <div class="table-wrap">
 <table>
-<thead><tr><th>Tier</th><th>N graded</th><th>Hit rate</th></tr></thead>
+<thead><tr><th>Tier</th><th>Picks</th><th>W-L</th><th>Hit rate</th></tr></thead>
 <tbody>
-<tr><td class="tier-HIGH">HIGH</td><td class="num">44</td><td class="num">68.2%</td></tr>
-<tr><td class="tier-MED">MED</td><td class="num">85</td><td class="num">68.2%</td></tr>
-<tr><td class="tier-LOW">LOW</td><td class="num">50</td><td class="num">60.0%</td></tr>
+<tr><td class="tier-HIGH">HIGH</td><td class="num">44</td><td class="num">30-14</td><td class="num">68.2%</td></tr>
+<tr><td class="tier-MED">MED</td><td class="num">85</td><td class="num">58-27</td><td class="num">68.2%</td></tr>
+<tr><td class="tier-LOW">LOW</td><td class="num">50</td><td class="num">30-20</td><td class="num">60.0%</td></tr>
 </tbody>
 </table>
 </div>
 
-<h2>Recent staked picks</h2>
+<h2>Recent staked bets (latest 15)</h2>
 <div class="table-wrap">
 <table>
 <thead><tr><th>Date</th><th>Event</th><th>Pick</th><th>Tier</th><th>Odds</th><th>Stake</th><th>Result</th><th>P&amp;L</th></tr></thead>
@@ -95,7 +117,7 @@
 </div>
 
 <footer>Educational · research only · not financial advice ·
-<a href="index.html">&larr; back to Vantage Picks</a></footer>
+<a href="index.html">&larr; back to Vantage Bets</a></footer>
 
 </body>
 </html>
